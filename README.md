@@ -2,7 +2,7 @@
 
 **BSC Computer Science student · Android Developer · University of Lahore (Sargodha)**
 
-I vibe code for fun — building the things I believe I need in my daily life, with **Kotlin** and **Jetpack Compose**.
+I vibe code for fun — building the things I believe I need in my daily life.
 
 ## 🚀 Featured Project
 
