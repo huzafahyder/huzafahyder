@@ -20,10 +20,6 @@ A fully offline habit tracker for Android. Tasks, prayers with real on-device pr
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 📊 GitHub Stats
-
-![Huzafa's GitHub stats](https://github-readme-stats.vercel.app/api?username=huzafahyder&show_icons=true&theme=dark&hide_border=true)
-
 ## 🤝 Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/huzafa-hyder)
