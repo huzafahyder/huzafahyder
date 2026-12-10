@@ -2,7 +2,7 @@
 
 **BSC Computer Science student · Android Developer · University of Lahore (Sargodha)**
 
-I build Android apps with **Kotlin** and **Jetpack Compose** — fully offline, dark UI, and made to be better than the apps already out there.
+I vibe code for fun — building the things I believe I need in my daily life, with **Kotlin** and **Jetpack Compose**.
 
 ## 🚀 Featured Project
 
