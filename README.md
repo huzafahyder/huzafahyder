@@ -1,6 +1,6 @@
 # Hi, I'm Huzafa Hyder 👋
 
-**BSC Computer Science student · Android Developer · University of Lahore (Sargodha)**
+**BSC Computer Science student · Android Developer · University of Lahore, Sargodha Campus**
 
 I vibe code for fun — building the things I believe I need in my daily life.
 
